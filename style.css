@@ -1174,6 +1174,10 @@ h2{
 .team-container p{
     margin-left: 40%;
 }
+.team-container .apps a{
+    margin-left:40%;
+    color:black;
+}
 
 
 
@@ -1290,10 +1294,6 @@ h2{
     margin-left:0;
 }
 
-.about-container .apps a{
-    margin-left:0;
-    color:black;
-}
 
 
 
