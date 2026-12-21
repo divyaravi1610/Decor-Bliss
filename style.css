@@ -1175,7 +1175,7 @@ h2{
     margin-left: 40%;
 }
 
-.team-container .apps i{
+.team-container .apps a{
    padding: 10px;
    gap: 10px;
    color:black;
